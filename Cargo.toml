@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2024"
 rust-version = "1.88"
 description = "Discord-first Rent Free activity leaderboard"
+license = "MIT"
 publish = false
 
 [dependencies]

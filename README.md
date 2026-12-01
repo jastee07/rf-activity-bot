@@ -1,5 +1,7 @@
 # Rent Free activity bot
 
+Licensed under the [MIT License](LICENSE).
+
 A Discord-first leaderboard in Rust. It reads the existing clan activity export and provides interactive standings, member rank summaries, monthly comparisons, and staff-controlled recaps. The bot runs independently of the historical leaderboard website.
 
 Messages use Discord Components V2: green-accented containers, headings, a separated podium, grouped member statistics, dividers, and controls inside the container. All text remains selectable; no images or HTML/CSS are used. Recaps use a gold accent.

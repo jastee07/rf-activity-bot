@@ -1,0 +1,26 @@
+name: Bot checks
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo fmt --all -- --check
+      - run: cargo clippy --locked --all-targets -- -D warnings
+      - run: cargo test --locked
+      - run: cargo run --locked -- --source local --data examples/activity.json check
+      - run: cargo run --locked -- --source local --data examples/activity.json preview --output previews
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bot-previews
+          path: previews/

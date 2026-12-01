@@ -1,0 +1,11 @@
+.git
+.env
+.env.*
+target
+runtime
+previews
+leaderboards
+tests
+index.html
+leaderboard.js
+leaderboard.css

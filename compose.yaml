@@ -1,0 +1,23 @@
+services:
+  bot:
+    build: .
+    restart: unless-stopped
+    init: true
+    env_file: .env
+    environment:
+      ACTIVITY_JSON: /data/activity/combined-leaderboard.json
+      ACTIVITY_WATERMARK: /data/activity/watermark.json
+      BOT_STATE_PATH: /data/state/state.json
+    volumes:
+      # Mount the directory so atomic file replacements are visible inside the container.
+      - ./leaderboards:/data/activity:ro
+      - bot-state:/data/state
+    stop_grace_period: 30s
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: '3'
+
+volumes:
+  bot-state:

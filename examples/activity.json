@@ -1,0 +1,482 @@
+{
+  "1": {
+    "displayName": "Example Member 01",
+    "level": 2,
+    "xp": 7,
+    "messages": 311,
+    "vcHours": 3.75,
+    "womPoints": 5,
+    "messagesByMonth": {
+      "2026-10": 103,
+      "2026-11": 208
+    },
+    "vcHoursByMonth": {
+      "2026-10": 1.25,
+      "2026-11": 2.5
+    },
+    "womPointsByFile": {
+      "wom-leaderboard-10-2026.json": 2,
+      "wom-leaderboard-11-2026.json": 3
+    }
+  },
+  "2": {
+    "displayName": "Example Member 02",
+    "level": 3,
+    "xp": 14,
+    "messages": 322,
+    "vcHours": 4.5,
+    "womPoints": 10,
+    "messagesByMonth": {
+      "2026-10": 106,
+      "2026-11": 216
+    },
+    "vcHoursByMonth": {
+      "2026-10": 1.5,
+      "2026-11": 3.0
+    },
+    "womPointsByFile": {
+      "wom-leaderboard-10-2026.json": 4,
+      "wom-leaderboard-11-2026.json": 6
+    }
+  },
+  "3": {
+    "displayName": "Example Member 03",
+    "level": 4,
+    "xp": 21,
+    "messages": 333,
+    "vcHours": 5.25,
+    "womPoints": 15,
+    "messagesByMonth": {
+      "2026-10": 109,
+      "2026-11": 224
+    },
+    "vcHoursByMonth": {
+      "2026-10": 1.75,
+      "2026-11": 3.5
+    },
+    "womPointsByFile": {
+      "wom-leaderboard-10-2026.json": 6,
+      "wom-leaderboard-11-2026.json": 9
+    }
+  },
+  "4": {
+    "displayName": "Example Member 04",
+    "level": 5,
+    "xp": 28,
+    "messages": 344,
+    "vcHours": 6.0,
+    "womPoints": 20,
+    "messagesByMonth": {
+      "2026-10": 112,
+      "2026-11": 232
+    },
+    "vcHoursByMonth": {
+      "2026-10": 2.0,
+      "2026-11": 4.0
+    },
+    "womPointsByFile": {
+      "wom-leaderboard-10-2026.json": 8,
+      "wom-leaderboard-11-2026.json": 12
+    }
+  },
+  "5": {
+    "displayName": "Example Member 05",
+    "level": 6,
+    "xp": 35,
+    "messages": 355,
+    "vcHours": 6.75,
+    "womPoints": 25,
+    "messagesByMonth": {
+      "2026-10": 115,
+      "2026-11": 240
+    },
+    "vcHoursByMonth": {
+      "2026-10": 2.25,
+      "2026-11": 4.5
+    },
+    "womPointsByFile": {
+      "wom-leaderboard-10-2026.json": 10,
+      "wom-leaderboard-11-2026.json": 15
+    }
+  },
+  "6": {
+    "displayName": "Example Member 06",
+    "level": 1,
+    "xp": 42,
+    "messages": 366,
+    "vcHours": 7.5,
+    "womPoints": 30,
+    "messagesByMonth": {
+      "2026-10": 118,
+      "2026-11": 248
+    },
+    "vcHoursByMonth": {
+      "2026-10": 2.5,
+      "2026-11": 5.0
+    },
+    "womPointsByFile": {
+      "wom-leaderboard-10-2026.json": 12,
+      "wom-leaderboard-11-2026.json": 18
+    }
+  },
+  "7": {
+    "displayName": "Example Member 07",
+    "level": 2,
+    "xp": 49,
+    "messages": 377,
+    "vcHours": 8.25,
+    "womPoints": 35,
+    "messagesByMonth": {
+      "2026-10": 121,
+      "2026-11": 256
+    },
+    "vcHoursByMonth": {
+      "2026-10": 2.75,
+      "2026-11": 5.5
+    },
+    "womPointsByFile": {
+      "wom-leaderboard-10-2026.json": 14,
+      "wom-leaderboard-11-2026.json": 21
+    }
+  },
+  "8": {
+    "displayName": "Example Member 08",
+    "level": 3,
+    "xp": 56,
+    "messages": 388,
+    "vcHours": 9.0,
+    "womPoints": 40,
+    "messagesByMonth": {
+      "2026-10": 124,
+      "2026-11": 264
+    },
+    "vcHoursByMonth": {
+      "2026-10": 3.0,
+      "2026-11": 6.0
+    },
+    "womPointsByFile": {
+      "wom-leaderboard-10-2026.json": 16,
+      "wom-leaderboard-11-2026.json": 24
+    }
+  },
+  "9": {
+    "displayName": "Example Member 09",
+    "level": 4,
+    "xp": 63,
+    "messages": 399,
+    "vcHours": 9.75,
+    "womPoints": 45,
+    "messagesByMonth": {
+      "2026-10": 127,
+      "2026-11": 272
+    },
+    "vcHoursByMonth": {
+      "2026-10": 3.25,
+      "2026-11": 6.5
+    },
+    "womPointsByFile": {
+      "wom-leaderboard-10-2026.json": 18,
+      "wom-leaderboard-11-2026.json": 27
+    }
+  },
+  "10": {
+    "displayName": "Example Member 10",
+    "level": 5,
+    "xp": 70,
+    "messages": 410,
+    "vcHours": 10.5,
+    "womPoints": 50,
+    "messagesByMonth": {
+      "2026-10": 130,
+      "2026-11": 280
+    },
+    "vcHoursByMonth": {
+      "2026-10": 3.5,
+      "2026-11": 7.0
+    },
+    "womPointsByFile": {
+      "wom-leaderboard-10-2026.json": 20,
+      "wom-leaderboard-11-2026.json": 30
+    }
+  },
+  "11": {
+    "displayName": "Example Member 11",
+    "level": 6,
+    "xp": 77,
+    "messages": 421,
+    "vcHours": 11.25,
+    "womPoints": 55,
+    "messagesByMonth": {
+      "2026-10": 133,
+      "2026-11": 288
+    },
+    "vcHoursByMonth": {
+      "2026-10": 3.75,
+      "2026-11": 7.5
+    },
+    "womPointsByFile": {
+      "wom-leaderboard-10-2026.json": 22,
+      "wom-leaderboard-11-2026.json": 33
+    }
+  },
+  "12": {
+    "displayName": "Example Member 12",
+    "level": 1,
+    "xp": 84,
+    "messages": 432,
+    "vcHours": 12.0,
+    "womPoints": 60,
+    "messagesByMonth": {
+      "2026-10": 136,
+      "2026-11": 296
+    },
+    "vcHoursByMonth": {
+      "2026-10": 4.0,
+      "2026-11": 8.0
+    },
+    "womPointsByFile": {
+      "wom-leaderboard-10-2026.json": 24,
+      "wom-leaderboard-11-2026.json": 36
+    }
+  },
+  "13": {
+    "displayName": "Example Member 13",
+    "level": 2,
+    "xp": 91,
+    "messages": 443,
+    "vcHours": 12.75,
+    "womPoints": 65,
+    "messagesByMonth": {
+      "2026-10": 139,
+      "2026-11": 304
+    },
+    "vcHoursByMonth": {
+      "2026-10": 4.25,
+      "2026-11": 8.5
+    },
+    "womPointsByFile": {
+      "wom-leaderboard-10-2026.json": 26,
+      "wom-leaderboard-11-2026.json": 39
+    }
+  },
+  "14": {
+    "displayName": "Example Member 14",
+    "level": 3,
+    "xp": 98,
+    "messages": 454,
+    "vcHours": 13.5,
+    "womPoints": 70,
+    "messagesByMonth": {
+      "2026-10": 142,
+      "2026-11": 312
+    },
+    "vcHoursByMonth": {
+      "2026-10": 4.5,
+      "2026-11": 9.0
+    },
+    "womPointsByFile": {
+      "wom-leaderboard-10-2026.json": 28,
+      "wom-leaderboard-11-2026.json": 42
+    }
+  },
+  "15": {
+    "displayName": "Example Member 15",
+    "level": 4,
+    "xp": 105,
+    "messages": 465,
+    "vcHours": 14.25,
+    "womPoints": 75,
+    "messagesByMonth": {
+      "2026-10": 145,
+      "2026-11": 320
+    },
+    "vcHoursByMonth": {
+      "2026-10": 4.75,
+      "2026-11": 9.5
+    },
+    "womPointsByFile": {
+      "wom-leaderboard-10-2026.json": 30,
+      "wom-leaderboard-11-2026.json": 45
+    }
+  },
+  "16": {
+    "displayName": "Example Member 16",
+    "level": 5,
+    "xp": 112,
+    "messages": 476,
+    "vcHours": 15.0,
+    "womPoints": 80,
+    "messagesByMonth": {
+      "2026-10": 148,
+      "2026-11": 328
+    },
+    "vcHoursByMonth": {
+      "2026-10": 5.0,
+      "2026-11": 10.0
+    },
+    "womPointsByFile": {
+      "wom-leaderboard-10-2026.json": 32,
+      "wom-leaderboard-11-2026.json": 48
+    }
+  },
+  "17": {
+    "displayName": "Example Member 17",
+    "level": 6,
+    "xp": 119,
+    "messages": 487,
+    "vcHours": 15.75,
+    "womPoints": 85,
+    "messagesByMonth": {
+      "2026-10": 151,
+      "2026-11": 336
+    },
+    "vcHoursByMonth": {
+      "2026-10": 5.25,
+      "2026-11": 10.5
+    },
+    "womPointsByFile": {
+      "wom-leaderboard-10-2026.json": 34,
+      "wom-leaderboard-11-2026.json": 51
+    }
+  },
+  "18": {
+    "displayName": "Example Member 18",
+    "level": 1,
+    "xp": 126,
+    "messages": 498,
+    "vcHours": 16.5,
+    "womPoints": 90,
+    "messagesByMonth": {
+      "2026-10": 154,
+      "2026-11": 344
+    },
+    "vcHoursByMonth": {
+      "2026-10": 5.5,
+      "2026-11": 11.0
+    },
+    "womPointsByFile": {
+      "wom-leaderboard-10-2026.json": 36,
+      "wom-leaderboard-11-2026.json": 54
+    }
+  },
+  "19": {
+    "displayName": "Example Member 19",
+    "level": 2,
+    "xp": 133,
+    "messages": 509,
+    "vcHours": 17.25,
+    "womPoints": 95,
+    "messagesByMonth": {
+      "2026-10": 157,
+      "2026-11": 352
+    },
+    "vcHoursByMonth": {
+      "2026-10": 5.75,
+      "2026-11": 11.5
+    },
+    "womPointsByFile": {
+      "wom-leaderboard-10-2026.json": 38,
+      "wom-leaderboard-11-2026.json": 57
+    }
+  },
+  "20": {
+    "displayName": "Example Member 20",
+    "level": 3,
+    "xp": 140,
+    "messages": 520,
+    "vcHours": 18.0,
+    "womPoints": 100,
+    "messagesByMonth": {
+      "2026-10": 160,
+      "2026-11": 360
+    },
+    "vcHoursByMonth": {
+      "2026-10": 6.0,
+      "2026-11": 12.0
+    },
+    "womPointsByFile": {
+      "wom-leaderboard-10-2026.json": 40,
+      "wom-leaderboard-11-2026.json": 60
+    }
+  },
+  "21": {
+    "displayName": "Example Member 21",
+    "level": 4,
+    "xp": 147,
+    "messages": 531,
+    "vcHours": 18.75,
+    "womPoints": 105,
+    "messagesByMonth": {
+      "2026-10": 163,
+      "2026-11": 368
+    },
+    "vcHoursByMonth": {
+      "2026-10": 6.25,
+      "2026-11": 12.5
+    },
+    "womPointsByFile": {
+      "wom-leaderboard-10-2026.json": 42,
+      "wom-leaderboard-11-2026.json": 63
+    }
+  },
+  "22": {
+    "displayName": "Example Member 22",
+    "level": 5,
+    "xp": 154,
+    "messages": 542,
+    "vcHours": 19.5,
+    "womPoints": 110,
+    "messagesByMonth": {
+      "2026-10": 166,
+      "2026-11": 376
+    },
+    "vcHoursByMonth": {
+      "2026-10": 6.5,
+      "2026-11": 13.0
+    },
+    "womPointsByFile": {
+      "wom-leaderboard-10-2026.json": 44,
+      "wom-leaderboard-11-2026.json": 66
+    }
+  },
+  "23": {
+    "displayName": "Example Member 23",
+    "level": 6,
+    "xp": 161,
+    "messages": 553,
+    "vcHours": 20.25,
+    "womPoints": 115,
+    "messagesByMonth": {
+      "2026-10": 169,
+      "2026-11": 384
+    },
+    "vcHoursByMonth": {
+      "2026-10": 6.75,
+      "2026-11": 13.5
+    },
+    "womPointsByFile": {
+      "wom-leaderboard-10-2026.json": 46,
+      "wom-leaderboard-11-2026.json": 69
+    }
+  },
+  "24": {
+    "displayName": "Example Member 24",
+    "level": 1,
+    "xp": 168,
+    "messages": 564,
+    "vcHours": 21.0,
+    "womPoints": 120,
+    "messagesByMonth": {
+      "2026-10": 172,
+      "2026-11": 392
+    },
+    "vcHoursByMonth": {
+      "2026-10": 7.0,
+      "2026-11": 14.0
+    },
+    "womPointsByFile": {
+      "wom-leaderboard-10-2026.json": 48,
+      "wom-leaderboard-11-2026.json": 72
+    }
+  }
+}

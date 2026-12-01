@@ -1,0 +1,9 @@
+/target/
+.env
+.env.*
+!.env.example
+/runtime/
+/previews/
+/leaderboards/
+*.tmp
+.DS_Store
